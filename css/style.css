@@ -742,6 +742,7 @@ body {
 .highlight-number {
   width: 35px;
   height: 35px;
+  flex-shrink: 0;
   border-radius: 50%;
   background-color: #4c0b31;
   color: #ffffff;
@@ -940,11 +941,15 @@ body {
     font-size: 1.6rem;
   }
 
+
   .highlight-number {
     width: 34px;
     height: 34px;
     font-size: 0.9rem;
+    flex-shrink: 0;
+    min-width: 34px;
   }
+
 
   .about-img img {
     height: 100%;
@@ -1092,6 +1097,12 @@ body {
   text-align: center;
   font-size: 14px;
   color: #000000;
+}
+
+@media(max-width:768px) {
+  .footer-bottom {
+    margin-bottom: 70px;
+  }
 }
 
 .footer-bottom a {
